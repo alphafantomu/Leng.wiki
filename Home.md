@@ -3,7 +3,7 @@
 
 ## About
 * [How do I install Leng into my project?](https://github.com/alphafantomu/Leng/wiki/Installation)
-* What are droplets?
+* [What are droplets?](https://github.com/alphafantomu/Leng/wiki/Droplets)
 * What is a Leng Package?
 * How do I create my own enumerations?
 * How do I configure Leng?
