@@ -2,7 +2,7 @@
 ***Leng*** meaning "Cold" in Chinese, is an engine framework for the [LÖVE framework](https://love2d.org/), more information on Leng can be found [here](https://github.com/alphafantomu/Leng).
 
 ## About
-* How do I install Leng into my project?
+* [How do I install Leng into my project?](https://github.com/alphafantomu/Leng/wiki/Installation)
 * What are droplets?
 * What is a Leng Package?
 * How do I create my own enumerations?
