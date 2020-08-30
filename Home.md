@@ -24,7 +24,7 @@ You can find core droplets below that are provided by Leng itself.
 You can find core framework and functionality provided by Leng here.
 * config
 * audio
-* continum
+* continuum
 * enum
 * extend
 * liner
